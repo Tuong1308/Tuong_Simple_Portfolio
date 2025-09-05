@@ -1,0 +1,102 @@
+/*  mobile */
+@media only screen and (max-width: 480px) {
+  /* header */
+  .header .header-right{
+    display: none
+  }
+  .header .header-title{
+    font-size: 24px;
+  }
+
+/* banner */
+.banner{
+  text-align: center;
+  padding: 1rem 2rem 5rem;
+}
+
+.banner .banner-title{
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.banner .banner-subtitle{
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* introduction */
+
+.introduction{
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.introduction .intro-bot{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.introduction .intro-left{
+  margin: 0;
+  text-align: center;
+}
+
+.introduction .intro-right{
+  margin-top: 40px;
+  text-align: center;
+  margin-left: 0;
+  font-size: 17px;
+}
+
+/* skills */
+.skills{
+  padding: 3rem 1rem;
+}
+
+.skills .skills-bot{
+  display: block;
+  flex-direction: column;
+}
+
+.skills .skills-1{
+  margin-bottom: 40px;
+}
+
+.skills .skills-2{
+  margin-bottom: 40px;
+}
+
+.skills .skills-3{
+  margin-bottom: 40px;
+}
+
+.skills .skills-4{
+  margin-bottom: 40px;
+}
+
+/* project */
+.project{
+  padding: 3rem 1rem;
+}
+
+.project .project-bot{
+  display: block;
+  flex-direction: column;
+}
+
+.project .project-all{
+  margin-bottom: 40px;
+}
+
+/* contact */
+.contact{
+  padding: 3rem 1rem;
+}
+
+.contact .contact-button{
+  width: 100%;
+  font-size: 15px;
+  padding: 15px;
+}
+}
